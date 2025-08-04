@@ -7,7 +7,7 @@ import { Color } from '../painter/types.ts';
 import { Square } from './Square.tsx';
 
 const COLOR_ORDER = [Color.Gray, Color.Green, Color.Yellow];
-const INVALID_CHARACTER = '—';
+const INVALID_CHARACTER = ' ';
 
 const getNextColor = (current: Color) => {
   const currentIndex = COLOR_ORDER.indexOf(current);

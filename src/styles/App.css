@@ -10,6 +10,7 @@
 }
 
 h1 {
+  font-family: 'nyt-franklin-condensed', sans-serif;
   font-size: min(8vw, 8vh);
 }
 
@@ -38,36 +39,39 @@ h1 {
   height: min(12vw, 6rem);
   font-size: min(12vw, 6rem);
 
-  transition: background-color 100ms ease-in-out, transform 150ms ease-in-out;
-  /*border: solid 4px var(--gray);*/
+  opacity: 1;
+  transition:
+          background-color 100ms ease-in-out,
+          transform 75ms ease-in,
+          opacity 300ms ease-in-out;
+}
+
+.valid > .square {
+  opacity: 1;
+}
+
+.invalid > .square {
+  opacity: 0.5;
 }
 
 .square:hover {
   transform: scale(1.1);
+
   box-shadow: 0 0 10px var(--black);
 }
 
-.square:hover:active {
-  transform: scale(0.85);
-}
-
 .correct-word {
-  font-family: 'nyt-franklin', sans-serif;
-  text-transform: uppercase;
-  text-align: center;
+  width: calc(min(12vw, 6rem) * 4);
+  padding: 0 0 0.75rem 0;
+
   border: none;
   outline: none;
 
+  font-family: 'nyt-franklin', sans-serif;
   font-size: min(12vw, 6rem);
-  padding: 0 0 0.75rem 0;
 
-  width: calc(min(12vw, 6rem) * 4);
   line-height: min(12vw, 6rem);
+  text-transform: uppercase;
+  text-align: center;
 }
 
-/*
-TODO: find a better way to convey invalid color combination to the user
- */
-.invalid {
-  /*opacity: 0.8;*/
-}
