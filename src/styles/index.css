@@ -1,0 +1,36 @@
+@font-face {
+  font-family: 'nyt-franklin';
+  src: url('../assets/font.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'nyt-franklin-condensed';
+  src: url('../assets/font-condensed.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --square-green: #538d4e;
+  --square-yellow: #b59f3b;
+  --square-gray: #3a3a3c;
+  --black: #121213;
+
+  font-family: 'nyt-franklin', sans-serif;
+  font-weight: 600;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--black);
+}
+
+h1 {
+  font-family: 'nyt-franklin-condensed', sans-serif;
+}
