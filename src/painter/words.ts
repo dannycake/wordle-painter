@@ -22,6 +22,7 @@ const search = (correctWord: string, colors: Color[]): string[] => {
       switch (targetColor) {
         // letter shows up in the same position
         case Color.Green:
+          if (!letterCounts[currentLetter]) return;
           if (currentLetter !== correctLetter) return;
           letterCounts[currentLetter]--;
           break;
