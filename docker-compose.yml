@@ -1,0 +1,8 @@
+services:
+  wordle-painter:
+    build: .
+    image: wordle-painter
+    container_name: wordle-painter
+    ports:
+      - "8090:80"
+    restart: unless-stopped
